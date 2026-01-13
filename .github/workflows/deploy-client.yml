@@ -1,0 +1,52 @@
+name: Deploy client to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: client
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - run: npm install
+      - run: npm run build
+
+      # Detect output folder: CRA -> build, Vite -> dist
+      - name: Detect build output folder
+        run: |
+          node -e "const fs=require('fs'); const p=JSON.parse(fs.readFileSync('package.json','utf8')); const deps={...(p.dependencies||{}),...(p.devDependencies||{})}; const out = deps.vite ? 'dist' : 'build'; fs.writeFileSync(process.env.GITHUB_ENV, 'OUT_DIR='+out+'\n', {flag:'a'}); console.log('OUT_DIR=', out);"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: client/${{ env.OUT_DIR }}
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
