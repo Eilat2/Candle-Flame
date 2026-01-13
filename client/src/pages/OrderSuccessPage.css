@@ -1,0 +1,83 @@
+.success-container {
+  max-width: 600px;                 /* רוחב מקסימלי של הקופסה */
+  margin: 40px auto;                /* מרכז אופקית + רווח מלמעלה/למטה */
+  padding: 30px;                    /* ריווח פנימי נוח */
+  background-color: #ffffff;        /* רקע לבן (כרטיס) */
+  border-radius: 16px;              /* פינות מעוגלות */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* צל עדין סביב הכרטיס */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* פונט נעים לקריאה */
+  direction: rtl;                   /* כיוון ימין→שמאל לטקסט בעברית */
+  text-align: right;                /* יישור טקסט לימין */
+}
+
+.success-container h2 {
+  color: #5c4816;                   /* צבע כותרת חום/זהוב */
+  font-size: 26px;                  /* גודל כותרת ראשית */
+  margin-bottom: 10px;              /* רווח מתחת לכותרת */
+  text-align: center;               /* ממרכז את הכותרת */
+}
+
+.order-id {
+  text-align: center;               /* מזהה ההזמנה מיושר למרכז */
+  margin-top: 10px;                 /* רווח מעל */
+  font-size: 16px;                  /* גודל טקסט */
+  color: #333;                      /* טקסט אפור כהה */
+}
+
+.success-container h3 {
+  font-size: 20px;                  /* גודל כותרת משנה */
+  margin-top: 30px;                 /* רווח מעל הכותרת */
+  margin-bottom: 10px;              /* רווח מתחת לכותרת */
+  color: #444;                      /* צבע טקסט */
+  text-align: center;               /* ממרכז כותרות משנה */
+}
+
+.success-container p {
+  margin: 8px 0;                    /* רווח אנכי בין פסקאות */
+  font-size: 16px;                  /* גודל טקסט רגיל */
+  color: #333;                      /* טקסט אפור כהה */
+}
+
+.success-container ul {
+  padding: 0;                       /* מסיר ריווח פנימי ברירת מחדל */
+  list-style: none;                 /* בלי נקודות לרשימה */
+  margin: 0 0 20px 0;               /* רווח תחתון מהרשימה */
+}
+
+.success-container li {
+  padding: 6px 0;                   /* ריווח פנימי לפריט */
+  border-bottom: 1px solid #eee;    /* קו מפריד עדין בין פריטים */
+  font-size: 15px;                  /* גודל טקסט מעט קטן יותר */
+}
+
+.success-container strong {
+  font-weight: bold;                /* הדגשה */
+  color: #000;                      /* שחור מלא לפרטים חשובים */
+}
+
+.success-container .thanks {
+  margin-top: 30px;                 /* רווח מעל הודעת תודה */
+  text-align: center;               /* מיושר למרכז */
+  font-size: 18px;                  /* טיפה גדול יותר */
+  color: #5c4816;                   /* צבע תואם לכותרת */
+}
+
+.back-button {
+  all: unset;                       /* מאפס את כל סגנונות ברירת המחדל של כפתור/קישור */
+  display: inline-block;            /* מציג ככפתור/אלמנט שורה-בלוק */
+  margin-top: 25px;                 /* רווח מעל הכפתור */
+  padding: 12px 24px;               /* ריווח פנימי (גובה/רוחב) */
+  font-size: 16px;                  /* גודל טקסט */
+  background: linear-gradient(to right, #8d6e63, #a1887f); /* גרדיאנט חומים */
+  color: white;                     /* טקסט לבן */
+  border: none;                     /* בלי מסגרת */
+  border-radius: 30px;              /* פינות "גלולה" */
+  cursor: pointer;                  /* סמן יד */
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* מעבר חלק בהובר */
+  /* שימי לב: הייתה כאן כפילות של display: inline-block – השארתי אחת */
+}
+
+.back-button:hover {
+  transform: scale(1.05);           /* הגדלה קטנה בהובר – מרגיש לחיץ */
+  box-shadow: 0 4px 12px rgba(93, 64, 55, 0.3); /* צל חם בהובר */
+}

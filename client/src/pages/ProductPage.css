@@ -1,0 +1,28 @@
+.product-page {
+  max-width: 800px;   /* מגביל רוחב לקריאות נוחה */
+  margin: auto;       /* ממקם את הקונטיינר במרכז אופקי */
+  padding: 20px;      /* ריווח פנימי סביב התוכן */
+  text-align: center; /* ממרכז את כל הטקסט והאלמנטים בפנים */
+}
+
+.product-img {
+  width: 300px;       /* רוחב קבוע לתמונת המוצר */
+  border-radius: 8px; /* פינות מעוגלות למראה רך */
+}
+
+/* כפתור הוספה לעגלה – מראה נקי ותחושת אינטראקציה */
+.add-to-cart-button {
+  padding: 10px 20px;                 /* ריווח פנימי נוח */
+  font-size: 16px;                    /* גודל טקסט קריא */
+  cursor: pointer;                    /* סמן יד בריחוף */
+  border-radius: 6px;                 /* פינות מעוגלות */
+  border: none;                       /* ללא מסגרת ברירת מחדל */
+  background-color: #f3f3f3;          /* רקע בהיר עדין */
+  transition: opacity 0.2s, transform 0.1s; /* מעבר חלק באינטראקציות */
+}
+
+/* פידבק לחיצה – דהייה קלה ו"ירידה" קטנה כמו לחיצה אמיתית */
+.add-to-cart-button:active {
+  opacity: 0.7;
+  transform: translateY(1px);
+}

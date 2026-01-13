@@ -1,0 +1,16 @@
+.add-to-cart-home {
+  background-color: #c1975f95;   /* צבע רקע של הכפתור (חום-בהיר שקוף) */
+  color: rgb(255, 255, 255);    /* צבע הטקסט בלבן */
+  border: none;                 /* בלי מסגרת */
+  padding: 8px 12px;            /* ריווח פנימי (גובה ורוחב) */
+  cursor: pointer;              /* כשהעכבר מעל – מראה יד */
+  border-radius: 5px;           /* פינות מעוגלות */
+  margin-top: 10px;             /* רווח למעלה */
+  font-size: 15px;              /* גודל טקסט */
+  transition: background-color 0.3s ease; 
+  /* מעבר חלק בצבע הרקע כשעוברים עם העכבר */
+}
+
+.add-to-cart-home:hover {
+  background-color: #b062418e; /* צבע רקע כשהעכבר מעל */
+}

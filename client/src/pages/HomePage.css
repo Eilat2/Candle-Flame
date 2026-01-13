@@ -1,0 +1,70 @@
+/* מכולת דף הבית – רקע, צבע טקסט וריווחים כלליים */
+.homepage-container {
+  padding: 20px;                 /* ריווח פנימי כללי לעמוד */
+  background-repeat: no-repeat;  /* שלא יחזור הרקע */
+  background-size: cover;        /* הרקע יכסה את כל המסך */
+  background-position: center;   /* ממרכז את התמונה */
+  min-height: 100vh;             /* לפחות גובה של מסך מלא */
+  color: white;                  /* טקסט לבן כברירת מחדל על רקע הבאנר */
+}
+
+/* תיבת טקסט פתיחה למעלה */
+.intro-box {
+  background-color: rgba(245, 240, 230, 0.1); /* שכבת שקיפות עדינה מעל הבאנר */
+  padding: 20px;                               /* ריווח פנימי נעים לקריאה */
+  border-radius: 12px;                         /* פינות מעוגלות */
+  max-width: 700px;                            /* מגביל רוחב לקריאות */
+  margin: 0 auto 30px auto;                    /* ממרכז את הקופסה ונותן רווח מתחת */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);    /* צל עדין */
+  text-align: center;                          /* מיושר למרכז */
+  transition: all 0.5s ease;                   /* מעבר חלק לאנימציות (fade-in) */
+}
+
+/* גריד של כרטיסי המוצרים */
+.candles-grid {
+  display: grid;                               /* פריסת גריד */
+  grid-template-columns: repeat(3, 1fr);       /* 3 עמודות בדסקטופ */
+  gap: 20px;                                   /* רווח בין כרטיסים */
+  transition: all 0.3s ease;                   /* מעבר חלק אם יש שינויי פריסה */
+}
+
+/* כותרת העמוד */
+.homepage-container h1 {
+  text-align: center;     /* ממרכז את הכותרת */
+  margin-bottom: 20px;    /* רווח מתחת לכותרת */
+  font-size: 2rem;        /* גודל כותרת */
+  color: white;           /* מחזק טקסט לבן על רקע תמונה */
+}
+.products-title {
+  color: white;           /* מחלקה ייעודית לכותרת "המוצרים שלנו" */
+}
+
+/* נקודת שבירה לטאבלט */
+@media (max-width: 900px) {
+  .candles-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 עמודות בטאבלט */
+  }
+
+  .intro-box {
+    padding: 16px;                            /* קצת קומפקטי יותר */
+  }
+}
+
+/* נקודת שבירה למובייל */
+@media (max-width: 600px) {
+  .candles-grid {
+    grid-template-columns: 1fr;              /* עמודה אחת במובייל */
+  }
+
+  .intro-box {
+    padding: 12px;                           /* קומפקטי עוד יותר */
+  }
+
+  .homepage-container h1 {
+    font-size: 1.5rem;                       /* כותרת קטנה יותר בנייד */
+  }
+
+  .intro-box p {
+    font-size: 0.95rem;                      /* טקסט מעט קטן יותר */
+  }
+}

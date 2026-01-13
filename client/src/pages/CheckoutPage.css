@@ -1,0 +1,43 @@
+.cart-list {
+  list-style: none;   /* בלי נקודות/מספור לרשימה */
+  padding: 0;         /* מסיר ריווח פנימי ברירת מחדל */
+  margin: 0;          /* מסיר ריווח חיצוני ברירת מחדל */
+}
+
+.cart-item {
+  display: flex;                /* פריסה אופקית: תמונה | פרטים | מחיר */
+  align-items: center;          /* מרכז אנכית את התוכן */
+  margin-bottom: 15px;          /* רווח בין פריטי העגלה */
+  padding: 10px;                /* ריווח פנימי לכל פריט */
+  border: 1px solid #ddd;       /* מסגרת דקה ועדינה */
+  border-radius: 8px;           /* פינות מעוגלות */
+  background-color: #f9f9f9;    /* רקע בהיר */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* צל עדין */
+}
+
+.cart-item img {
+  width: 60px;                  /* גודל תמונה קבוע */
+  height: 60px;
+  object-fit: cover;            /* ממלא את המסגרת בלי לעוות */
+  border-radius: 8px;           /* פינות מעוגלות לתמונה */
+  margin-right: 15px;           /* רווח בין התמונה לטקסט (ראה טיפ RTL למטה) */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2); /* צל קל לתמונה */
+}
+
+.cart-item-details {
+  flex-grow: 1;                 /* הפרטים תופסים את כל השטח הפנוי באמצע */
+}
+
+.cart-item-details h4 {
+  margin: 0 0 5px 0;            /* מרווח קטן מתחת לכותרת המוצר */
+}
+
+.cart-item-details p {
+  margin: 0;                    /* מסיר מרווחים מיותרים */
+  color: #555;                  /* טקסט משני אפור כהה */
+}
+
+.cart-item-price {
+  font-weight: bold;            /* מדגיש את המחיר הכולל */
+  font-size: 1.1em;             /* מעט גדול יותר מטקסט רגיל */
+}

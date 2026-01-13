@@ -1,0 +1,75 @@
+/* 🎯 עיצוב למכלול הטופס כולו */
+form {
+  max-width: 600px;               /* רוחב מקסימלי לטופס */
+  margin: 30px auto;              /* ממרכז אופקית, רווח אנכי מעל/מתחת */
+  padding: 20px;                  /* ריווח פנימי */
+  border: 1px solid #ccc;         /* מסגרת אפורה עדינה */
+  border-radius: 12px;            /* פינות מעוגלות */
+  background: #fff;               /* רקע לבן */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); /* צל עדין סביב הטופס */
+}
+
+/* 🏷️ עיצוב לתגיות label בתוך הטופס */
+form label {
+  display: block;                 /* כל תווית בשורה בפני עצמה */
+  margin-top: 10px;               /* רווח מעל התווית */
+  font-weight: bold;              /* טקסט מודגש */
+}
+
+/* ✍️ עיצוב לשדות טקסט ואימייל */
+form input[type="text"],
+form input[type="email"] {
+  width: 100%;                    /* רוחב מלא */
+  padding: 10px;                  /* ריווח פנימי */
+  margin-top: 4px;                /* רווח קטן בין label לקלט */
+  border-radius: 6px;             /* פינות מעוגלות לשדה */
+  border: 1px solid #ccc;         /* מסגרת דקה */
+  font-size: 1em;                 /* גודל טקסט סטנדרטי */
+}
+
+/* ⭕ עיצוב לכפתורי רדיו */
+form input[type="radio"] {
+  margin-right: 6px;              /* רווח קטן בין הכפתור לטקסט */
+}
+
+/* 📌 כותרת ראשית של הטופס */
+form h3 {
+  text-align: center;             /* ממרכז את הטקסט */
+  margin-bottom: 20px;            /* רווח מתחת לכותרת */
+}
+
+/* 📌 כותרות משנה */
+form h4 {
+  margin-top: 20px;               /* רווח מעל הכותרת */
+  font-size: 1.1em;               /* מעט גדול יותר מטקסט רגיל */
+  text-align: right;              /* יישור לימין (נוח ל־RTL) */
+}
+
+/* 🔘 כפתור שליחה */
+form button {
+  margin-top: 20px;               /* רווח מעל הכפתור */
+  padding: 12px;                  /* ריווח פנימי */
+  background-color: #222;         /* רקע כהה */
+  color: white;                   /* טקסט לבן */
+  border: none;                   /* בלי מסגרת */
+  border-radius: 8px;             /* פינות מעוגלות */
+  font-size: 1em;                 /* גודל טקסט רגיל */
+  cursor: pointer;                /* סמן יד על ריחוף */
+  width: 100%;                    /* כפתור ברוחב מלא */
+  transition: background-color 0.3s; /* מעבר חלק בצבע רקע */
+}
+
+/* 🖱️ אפקט ריחוף לכפתור */
+form button:hover {
+  background-color: #444;         /* הבהרה עדינה בריחוף */
+}
+
+/* ⚠️ הודעות שגיאה */
+.error {
+  color: red;                      /* טקסט אדום */
+  background-color: #ffe5e5;       /* רקע אדמדם עדין */
+  padding: 10px;                   /* ריווח פנימי */
+  border-radius: 6px;              /* פינות מעוגלות */
+  margin-bottom: 10px;             /* רווח מתחת להודעה */
+  text-align: center;              /* יישור למרכז */
+}

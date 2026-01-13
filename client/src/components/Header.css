@@ -1,0 +1,81 @@
+/* 🌞 מצב יום (כשעל ה<body> יש מחלקה light-theme) */
+.light-theme header {
+  background: #f3f3f3; /* רקע בהיר */
+  color: black;        /* טקסט שחור */
+}
+
+.light-theme header .logo-link {
+  color: black;        /* צבע קישור הלוגו/כותרת */
+}
+
+.light-theme header .cart-button {
+  color: black;        /* צבע כפתור העגלה */
+}
+
+/* 🌙 מצב לילה (כשעל ה<body> יש מחלקה dark-theme) */
+.dark-theme header {
+  background: #1e1e1e; /* רקע כהה */
+  color: white;         /* טקסט לבן */
+}
+
+.dark-theme header .logo-link {
+  color: white;         /* צבע קישור הלוגו/כותרת */
+}
+
+.dark-theme header .cart-button {
+  color: white;         /* צבע כפתור העגלה */
+}
+
+/* 🧱 עיצוב בסיסי לכל ההדר */
+header {
+  display: flex;                 /* פריסת Flex אופקית */
+  justify-content: space-between;/* רווח בין צדדים */
+  align-items: center;           /* יישור אנכי */
+  padding: 10px 20px;            /* ריווח פנימי */
+  position: relative;            /* לבן-אמצע עם absolute אם צריך */
+  direction: rtl;                /* פריסה לימין-לשמאל */
+}
+
+/* 🔗 קישור הלוגו/כותרת (מרכז) */
+header .logo-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;                      /* תופס מקום כדי לאפשר מרכז אמיתי */
+  text-decoration: none;        /* בלי קו תחתון */
+}
+
+/* 🖼️ תמונת הלוגו */
+header .logo-link img {
+  height: 40px;
+  margin-right: 10px;           /* רווח לפני הטקסט (ב־RTL אולי תעדיפי margin-left) */
+}
+
+/* 🏷️ כותרת */
+header .logo-link h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* 🛒 כפתור העגלה */
+header .cart-button {
+  position: relative;           /* כדי למקם את הבאדג' יחסית לכפתור */
+  background: none;             /* בלי רקע */
+  border: none;                 /* בלי מסגרת */
+  cursor: pointer;              /* יד */
+  font-size: 24px;              /* גודל האיקון/טקסט */
+  width: 60px;                  /* רוחב קבוע לכפתור */
+}
+
+/* 🔴 באדג' כמות על כפתור העגלה */
+header .cart-count {
+  position: absolute;
+  top: -5px;
+  right: -10px;                 /* מיקום בפינה */
+  background: red;              /* עיגול אדום */
+  border-radius: 50%;
+  color: white;                 /* טקסט לבן */
+  padding: 2px 6px;             /* ריווח פנימי קטן */
+  font-size: 12px;
+}

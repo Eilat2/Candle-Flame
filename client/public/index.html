@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <!-- ✅ מגדיר קידוד תווים כדי שעברית/אימוג'ים יוצגו נכון -->
+    <meta charset="utf-8" />
+
+    <!-- ✅ אייקון קטן שמופיע בלשונית של הדפדפן -->
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+
+    <!-- ✅ הופך את העמוד לרספונסיבי בנייד (התאמה לרוחב מסך) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- ✅ צבע ברירת מחדל לסרגל/כרום במובייל -->
+    <meta name="theme-color" content="#000000" />
+
+    <!-- ✅ תיאור לאינדוקס במנועי חיפוש -->
+    <meta
+      name="description"
+      content="Web site created using create-react-app"
+    />
+
+    <!-- ✅ אייקון ייעודי למכשירי iOS (כאפליקציה למסך הבית) -->
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+
+    <!-- ✅ קובץ manifest שמגדיר פרטי "אפליקציה" (שם, אייקונים, צבעים) -->
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <!-- ✅ כותרת הדף כפי שמופיעה בלשונית -->
+    <title>React App</title>
+
+    <!-- ✅ סגנונות בסיסיים למצב בהיר/כהה (החלפה ע"י הוספת מחלקה ל-body) -->
+    <style>
+      /* מצב בהיר */
+      body.light-theme {
+        background-color: #fff;
+        color: #222;
+        transition: all 0.3s ease;
+      }
+
+      /* מצב כהה */
+      body.dark-theme {
+        background-color: #222;
+        color: #ddd;
+        transition: all 0.3s ease;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ✅ הודעה למקרה שלמשתמש כבוי JavaScript (React צריך JS כדי לרוץ) -->
+    <noscript>יש לאפשר JavaScript כדי להפעיל את האתר.</noscript>
+
+    <!-- ✅ כאן React "מוזרקת" לדף. ReactDOM ירנדר לתוך האלמנט הזה -->
+    <div id="root"></div>
+  </body>
+</html>
